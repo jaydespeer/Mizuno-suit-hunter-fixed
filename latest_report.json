@@ -1,15 +1,74 @@
 {
-  "last_successful_scan": "2026-11-29T12:52:57.415273+00:00",
+  "last_successful_scan": "2026-11-29T14:00:06.351791+00:00",
   "marketplaces_checked": 3,
-  "listings_inspected": 0,
-  "qualifying_matches": 0,
-  "best_overall": null,
-  "cheapest_verified": null,
-  "manual_review": [],
-  "all_matches": [],
-  "errors": [
-    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
-    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
-    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
-  ]
+  "listings_inspected": 75,
+  "qualifying_matches": 1,
+  "best_overall": {
+    "id": "https://buyee.jp/mercari/item/m63503798058?conversionType=Mercari_DirectSearch",
+    "title": "12% OFFMizuno GX SONIC 5 ST M size high-speed swimsuit, FINA approved, competitive swimming.18,900 YEN(US$124.37)",
+    "model": "GX Sonic (Unspecified Generation)",
+    "price_jpy": 18900,
+    "price_gbp": 98.28,
+    "condition": "New / Unused (Inferred)",
+    "marketplace": "Buyee Mercari",
+    "url": "https://buyee.jp/mercari/item/m63503798058?conversionType=Mercari_DirectSearch",
+    "score": 85,
+    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
+    "badge": "BEST OVERALL"
+  },
+  "cheapest_verified": {
+    "id": "https://buyee.jp/mercari/item/m63503798058?conversionType=Mercari_DirectSearch",
+    "title": "12% OFFMizuno GX SONIC 5 ST M size high-speed swimsuit, FINA approved, competitive swimming.18,900 YEN(US$124.37)",
+    "model": "GX Sonic (Unspecified Generation)",
+    "price_jpy": 18900,
+    "price_gbp": 98.28,
+    "condition": "New / Unused (Inferred)",
+    "marketplace": "Buyee Mercari",
+    "url": "https://buyee.jp/mercari/item/m63503798058?conversionType=Mercari_DirectSearch",
+    "score": 85,
+    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
+    "badge": "BEST OVERALL"
+  },
+  "manual_review": [
+    {
+      "id": "https://buyee.jp/mercari/item/m92267347055?conversionType=Mercari_DirectSearch",
+      "title": "Mizuno GX-SONIC V ST 2XS about 4 times5,000 YEN(US$32.90)",
+      "model": "GX Sonic",
+      "price_jpy": 5000,
+      "price_gbp": 26.0,
+      "condition": "Uncertain",
+      "marketplace": "Buyee Mercari",
+      "url": "https://buyee.jp/mercari/item/m92267347055?conversionType=Mercari_DirectSearch",
+      "score": 0,
+      "reason": "Missing clear Size M evidence"
+    },
+    {
+      "id": "https://buyee.jp/item/jdirectitems/auction/u1249694299?conversionType=jdirectitems_auction_DirectSearch",
+      "title": "★Unused MIZUNO Mirror Goggles WA Approved GX・SONIC EYE G Cushion N3JEA321 (S419)★",
+      "model": "Unknown",
+      "price_jpy": 3000,
+      "price_gbp": 15.6,
+      "condition": "Uncertain",
+      "marketplace": "Buyee Yahoo Auctions",
+      "url": "https://buyee.jp/item/jdirectitems/auction/u1249694299?conversionType=jdirectitems_auction_DirectSearch",
+      "score": 0,
+      "reason": "Excluded term found: 'used'"
+    }
+  ],
+  "all_matches": [
+    {
+      "id": "https://buyee.jp/mercari/item/m63503798058?conversionType=Mercari_DirectSearch",
+      "title": "12% OFFMizuno GX SONIC 5 ST M size high-speed swimsuit, FINA approved, competitive swimming.18,900 YEN(US$124.37)",
+      "model": "GX Sonic (Unspecified Generation)",
+      "price_jpy": 18900,
+      "price_gbp": 98.28,
+      "condition": "New / Unused (Inferred)",
+      "marketplace": "Buyee Mercari",
+      "url": "https://buyee.jp/mercari/item/m63503798058?conversionType=Mercari_DirectSearch",
+      "score": 85,
+      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
+      "badge": "BEST OVERALL"
+    }
+  ],
+  "errors": []
 }

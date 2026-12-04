@@ -1,15 +1,97 @@
 {
-  "last_successful_scan": "2026-12-04T12:38:38.436404+00:00",
+  "last_successful_scan": "2026-12-04T13:57:20.633644+00:00",
   "marketplaces_checked": 3,
-  "listings_inspected": 0,
-  "qualifying_matches": 0,
-  "best_overall": null,
-  "cheapest_verified": null,
+  "listings_inspected": 75,
+  "qualifying_matches": 5,
+  "best_overall": {
+    "id": "https://buyee.jp/item/jdirectitems/auction/k1254322840?conversionType=jdirectitems_auction_DirectSearch",
+    "title": "13 Mizuno Men's Competitive Swimsuit M ★Saitama Representative Marking★ GX Sonic 3/N2MB6001 ★Woven Fabric ★Blue Graphic Pattern ★Competitive Shorts Half Spats ★FINA Approved",
+    "model": "GX Sonic (Unspecified Generation)",
+    "price_jpy": 14000,
+    "price_gbp": 72.8,
+    "condition": "New / Unused (Inferred)",
+    "marketplace": "Buyee Yahoo Auctions",
+    "url": "https://buyee.jp/item/jdirectitems/auction/k1254322840?conversionType=jdirectitems_auction_DirectSearch",
+    "score": 100,
+    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
+    "badge": "BEST OVERALL"
+  },
+  "cheapest_verified": {
+    "id": "https://buyee.jp/item/jdirectitems/auction/k1254322840?conversionType=jdirectitems_auction_DirectSearch",
+    "title": "13 Mizuno Men's Competitive Swimsuit M ★Saitama Representative Marking★ GX Sonic 3/N2MB6001 ★Woven Fabric ★Blue Graphic Pattern ★Competitive Shorts Half Spats ★FINA Approved",
+    "model": "GX Sonic (Unspecified Generation)",
+    "price_jpy": 14000,
+    "price_gbp": 72.8,
+    "condition": "New / Unused (Inferred)",
+    "marketplace": "Buyee Yahoo Auctions",
+    "url": "https://buyee.jp/item/jdirectitems/auction/k1254322840?conversionType=jdirectitems_auction_DirectSearch",
+    "score": 100,
+    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
+    "badge": "BEST OVERALL"
+  },
   "manual_review": [],
-  "all_matches": [],
-  "errors": [
-    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
-    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
-    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
-  ]
+  "all_matches": [
+    {
+      "id": "https://buyee.jp/item/jdirectitems/auction/k1254322840?conversionType=jdirectitems_auction_DirectSearch",
+      "title": "13 Mizuno Men's Competitive Swimsuit M ★Saitama Representative Marking★ GX Sonic 3/N2MB6001 ★Woven Fabric ★Blue Graphic Pattern ★Competitive Shorts Half Spats ★FINA Approved",
+      "model": "GX Sonic (Unspecified Generation)",
+      "price_jpy": 14000,
+      "price_gbp": 72.8,
+      "condition": "New / Unused (Inferred)",
+      "marketplace": "Buyee Yahoo Auctions",
+      "url": "https://buyee.jp/item/jdirectitems/auction/k1254322840?conversionType=jdirectitems_auction_DirectSearch",
+      "score": 100,
+      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
+      "badge": "BEST OVERALL"
+    },
+    {
+      "id": "https://buyee.jp/mercari/item/m74837333879?conversionType=Mercari_DirectSearch",
+      "title": "15% OFFMizuno GX SONIC III MR High-Speed ​​Swimsuit, Competitive Swimsuit, Size M, FINA Approved25,000 YEN(US$163.00)",
+      "model": "GX Sonic III",
+      "price_jpy": 25000,
+      "price_gbp": 130.0,
+      "condition": "New / Unused (Inferred)",
+      "marketplace": "Buyee Mercari",
+      "url": "https://buyee.jp/mercari/item/m74837333879?conversionType=Mercari_DirectSearch",
+      "score": 85,
+      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit."
+    },
+    {
+      "id": "https://buyee.jp/mercari/item/m56305533193?conversionType=Mercari_DirectSearch",
+      "title": "15% OFFMizuno GX SONIC III ST High-Speed ​​Swimsuit, Competitive Swimsuit, Size M, FINA Approved25,000 YEN(US$163.00)",
+      "model": "GX Sonic III",
+      "price_jpy": 25000,
+      "price_gbp": 130.0,
+      "condition": "New / Unused (Inferred)",
+      "marketplace": "Buyee Mercari",
+      "url": "https://buyee.jp/mercari/item/m56305533193?conversionType=Mercari_DirectSearch",
+      "score": 85,
+      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit."
+    },
+    {
+      "id": "https://buyee.jp/mercari/item/m54334128025?conversionType=Mercari_DirectSearch",
+      "title": "15% OFFExcellent condition Mizuno GX3 GX-SONIC III MR high-speed swimsuit, size M, FINA approved.25,000 YEN(US$163.00)",
+      "model": "GX Sonic III",
+      "price_jpy": 25000,
+      "price_gbp": 130.0,
+      "condition": "New / Unused (Inferred)",
+      "marketplace": "Buyee Mercari",
+      "url": "https://buyee.jp/mercari/item/m54334128025?conversionType=Mercari_DirectSearch",
+      "score": 85,
+      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit."
+    },
+    {
+      "id": "https://buyee.jp/mercari/item/m77412639680?conversionType=Mercari_DirectSearch",
+      "title": "15% OFFMizuno GX3 MR GX-SONIC III competitive swimsuit, size M25,000 YEN(US$163.00)",
+      "model": "GX Sonic III",
+      "price_jpy": 25000,
+      "price_gbp": 130.0,
+      "condition": "New / Unused (Inferred)",
+      "marketplace": "Buyee Mercari",
+      "url": "https://buyee.jp/mercari/item/m77412639680?conversionType=Mercari_DirectSearch",
+      "score": 85,
+      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit."
+    }
+  ],
+  "errors": []
 }

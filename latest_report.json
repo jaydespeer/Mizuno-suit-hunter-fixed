@@ -1,15 +1,48 @@
 {
-  "last_successful_scan": "2026-12-05T11:47:09.618192+00:00",
+  "last_successful_scan": "2026-12-05T12:54:08.442386+00:00",
   "marketplaces_checked": 3,
-  "listings_inspected": 0,
+  "listings_inspected": 75,
   "qualifying_matches": 0,
   "best_overall": null,
   "cheapest_verified": null,
-  "manual_review": [],
+  "manual_review": [
+    {
+      "id": "https://buyee.jp/mercari/item/m43514986500?conversionType=Mercari_DirectSearch",
+      "title": "15% OFFBrand new Mizuno GX-Sonic Royal MT half-length leggings, size S31,000 YEN(US$202.12)",
+      "model": "GX Sonic",
+      "price_jpy": 31000,
+      "price_gbp": 161.2,
+      "condition": "Uncertain",
+      "marketplace": "Buyee Mercari",
+      "url": "https://buyee.jp/mercari/item/m43514986500?conversionType=Mercari_DirectSearch",
+      "score": 0,
+      "reason": "Missing clear Size M evidence"
+    },
+    {
+      "id": "https://buyee.jp/mercari/item/m99278085811?conversionType=Mercari_DirectSearch",
+      "title": "15% OFFBrand new, size S, Mizuno GX-Sonic Royal PW36,999 YEN(US$241.24)",
+      "model": "GX Sonic",
+      "price_jpy": 36999,
+      "price_gbp": 192.39,
+      "condition": "Uncertain",
+      "marketplace": "Buyee Mercari",
+      "url": "https://buyee.jp/mercari/item/m99278085811?conversionType=Mercari_DirectSearch",
+      "score": 0,
+      "reason": "Missing clear Size M evidence"
+    },
+    {
+      "id": "https://buyee.jp/paypayfleamarket/item/z740092926?conversionType=jdirectitems_auction_DirectSearch",
+      "title": "Brand new, size S, Mizuno GX-Sonic Royal PW",
+      "model": "GX Sonic",
+      "price_jpy": 35199,
+      "price_gbp": 183.03,
+      "condition": "Uncertain",
+      "marketplace": "Buyee Yahoo Auctions",
+      "url": "https://buyee.jp/paypayfleamarket/item/z740092926?conversionType=jdirectitems_auction_DirectSearch",
+      "score": 0,
+      "reason": "Missing clear Size M evidence"
+    }
+  ],
   "all_matches": [],
-  "errors": [
-    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
-    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
-    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
-  ]
+  "errors": []
 }

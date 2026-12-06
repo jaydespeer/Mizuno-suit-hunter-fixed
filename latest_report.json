@@ -1,36 +1,11 @@
 {
-  "last_successful_scan": "2026-12-06T09:48:36.459838+00:00",
+  "last_successful_scan": "2026-12-06T10:49:29.129881+00:00",
   "marketplaces_checked": 3,
   "listings_inspected": 75,
   "qualifying_matches": 0,
   "best_overall": null,
   "cheapest_verified": null,
-  "manual_review": [
-    {
-      "id": "https://buyee.jp/mercari/item/m18338979939?conversionType=Mercari_DirectSearch",
-      "title": "15% OFFMIZUNO GX-SONIC ROYAL PW High-Speed ​​Competitive Swimsuit, Size XS34,000 YEN(US$221.68)",
-      "model": "GX Sonic",
-      "price_jpy": 34000,
-      "price_gbp": 176.8,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m18338979939?conversionType=Mercari_DirectSearch",
-      "score": 0,
-      "reason": "Missing clear Size M evidence"
-    },
-    {
-      "id": "https://buyee.jp/mercari/item/m73730052686?conversionType=Mercari_DirectSearch",
-      "title": "Mizuno GX・SONIC STREAM Half Suit Competitive Swimsuit, Size 2XL6,900 YEN(US$44.99)",
-      "model": "Unknown",
-      "price_jpy": 6900,
-      "price_gbp": 35.88,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m73730052686?conversionType=Mercari_DirectSearch",
-      "score": 0,
-      "reason": "Excluded term found: 'stream'"
-    }
-  ],
+  "manual_review": [],
   "all_matches": [],
   "errors": []
 }

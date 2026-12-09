@@ -1,49 +1,15 @@
 {
-  "last_successful_scan": "2026-12-09T08:50:08.262133+00:00",
+  "last_successful_scan": "2026-12-09T10:42:16.878230+00:00",
   "marketplaces_checked": 3,
-  "listings_inspected": 75,
-  "qualifying_matches": 1,
-  "best_overall": {
-    "id": "https://buyee.jp/mercari/item/m21397309409?conversionType=Mercari_DirectSearch",
-    "title": "12% OFFMIZUNO GX SONIC III MR competitive swimsuit, size M, FINA approved.13,000 YEN(US$85.02)",
-    "model": "GX Sonic III",
-    "price_jpy": 13000,
-    "price_gbp": 67.6,
-    "condition": "New / Unused (Inferred)",
-    "marketplace": "Buyee Mercari",
-    "url": "https://buyee.jp/mercari/item/m21397309409?conversionType=Mercari_DirectSearch",
-    "score": 85,
-    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-    "badge": "BEST OVERALL"
-  },
-  "cheapest_verified": {
-    "id": "https://buyee.jp/mercari/item/m21397309409?conversionType=Mercari_DirectSearch",
-    "title": "12% OFFMIZUNO GX SONIC III MR competitive swimsuit, size M, FINA approved.13,000 YEN(US$85.02)",
-    "model": "GX Sonic III",
-    "price_jpy": 13000,
-    "price_gbp": 67.6,
-    "condition": "New / Unused (Inferred)",
-    "marketplace": "Buyee Mercari",
-    "url": "https://buyee.jp/mercari/item/m21397309409?conversionType=Mercari_DirectSearch",
-    "score": 85,
-    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-    "badge": "BEST OVERALL"
-  },
+  "listings_inspected": 0,
+  "qualifying_matches": 0,
+  "best_overall": null,
+  "cheapest_verified": null,
   "manual_review": [],
-  "all_matches": [
-    {
-      "id": "https://buyee.jp/mercari/item/m21397309409?conversionType=Mercari_DirectSearch",
-      "title": "12% OFFMIZUNO GX SONIC III MR competitive swimsuit, size M, FINA approved.13,000 YEN(US$85.02)",
-      "model": "GX Sonic III",
-      "price_jpy": 13000,
-      "price_gbp": 67.6,
-      "condition": "New / Unused (Inferred)",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m21397309409?conversionType=Mercari_DirectSearch",
-      "score": 85,
-      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-      "badge": "BEST OVERALL"
-    }
-  ],
-  "errors": []
+  "all_matches": [],
+  "errors": [
+    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
+  ]
 }

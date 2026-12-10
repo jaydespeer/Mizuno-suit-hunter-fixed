@@ -1,24 +1,11 @@
 {
-  "last_successful_scan": "2026-12-10T20:57:24.898595+00:00",
+  "last_successful_scan": "2026-12-10T22:16:48.312399+00:00",
   "marketplaces_checked": 3,
   "listings_inspected": 75,
   "qualifying_matches": 0,
   "best_overall": null,
   "cheapest_verified": null,
-  "manual_review": [
-    {
-      "id": "https://buyee.jp/mercari/item/m10491053294?conversionType=Mercari_DirectSearch",
-      "title": "Brand new MIZUNO competitive swimwear, WA approved, GX SONIC STREAM.7,500 YEN(US$48.83)",
-      "model": "Unknown",
-      "price_jpy": 7500,
-      "price_gbp": 39.0,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m10491053294?conversionType=Mercari_DirectSearch",
-      "score": 0,
-      "reason": "Excluded term found: 'stream'"
-    }
-  ],
+  "manual_review": [],
   "all_matches": [],
   "errors": []
 }

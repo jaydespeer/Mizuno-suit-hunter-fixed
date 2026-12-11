@@ -1,36 +1,15 @@
 {
-  "last_successful_scan": "2026-12-11T11:57:34.149302+00:00",
+  "last_successful_scan": "2026-12-11T13:30:56.019980+00:00",
   "marketplaces_checked": 3,
-  "listings_inspected": 75,
+  "listings_inspected": 0,
   "qualifying_matches": 0,
   "best_overall": null,
   "cheapest_verified": null,
-  "manual_review": [
-    {
-      "id": "https://buyee.jp/mercari/item/m81583453440?conversionType=Mercari_DirectSearch",
-      "title": "12% OFFWomen's competitive swimwear GX・SONIC 6 Mizuno N2MGA70119,500 YEN(US$126.75)",
-      "model": "Unknown",
-      "price_jpy": 19500,
-      "price_gbp": 101.4,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m81583453440?conversionType=Mercari_DirectSearch",
-      "score": 0,
-      "reason": "Excluded term found: 'women'"
-    },
-    {
-      "id": "https://buyee.jp/mercari/item/m99762275915?conversionType=Mercari_DirectSearch",
-      "title": "MIZUNO GX SONIC III Competitive Swimsuit, Size M, Women's 42,500 YEN(US$16.25)",
-      "model": "Unknown",
-      "price_jpy": 2500,
-      "price_gbp": 13.0,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m99762275915?conversionType=Mercari_DirectSearch",
-      "score": 0,
-      "reason": "Excluded term found: 'women'"
-    }
-  ],
+  "manual_review": [],
   "all_matches": [],
-  "errors": []
+  "errors": [
+    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
+  ]
 }

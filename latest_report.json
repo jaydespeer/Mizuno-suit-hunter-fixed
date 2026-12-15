@@ -1,5 +1,5 @@
 {
-  "last_successful_scan": "2026-12-15T18:03:42.144365+00:00",
+  "last_successful_scan": "2026-12-15T19:40:55.384181+00:00",
   "marketplaces_checked": 3,
   "listings_inspected": 0,
   "qualifying_matches": 0,
@@ -8,8 +8,8 @@
   "manual_review": [],
   "all_matches": [],
   "errors": [
-    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: )",
-    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: )",
-    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: )"
+    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
   ]
 }

@@ -1,24 +1,15 @@
 {
-  "last_successful_scan": "2026-12-17T11:11:17.905147+00:00",
+  "last_successful_scan": "2026-12-17T11:52:05.795267+00:00",
   "marketplaces_checked": 3,
-  "listings_inspected": 75,
+  "listings_inspected": 0,
   "qualifying_matches": 0,
   "best_overall": null,
   "cheapest_verified": null,
-  "manual_review": [
-    {
-      "id": "https://buyee.jp/mercari/item/m52346932105?conversionType=Mercari_DirectSearch",
-      "title": "Mizuno GX SONIC IV ST GX4 Competitive Swimsuit, High-Speed ​​Swimsuit for Men7,980 YEN(US$51.64)",
-      "model": "GX Sonic",
-      "price_jpy": 7980,
-      "price_gbp": 41.5,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m52346932105?conversionType=Mercari_DirectSearch",
-      "score": 0,
-      "reason": "Missing clear Size M evidence"
-    }
-  ],
+  "manual_review": [],
   "all_matches": [],
-  "errors": []
+  "errors": [
+    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
+  ]
 }

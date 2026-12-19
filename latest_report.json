@@ -1,111 +1,15 @@
 {
-  "last_successful_scan": "2026-12-19T21:31:18.089152+00:00",
+  "last_successful_scan": "2026-12-19T22:11:11.350380+00:00",
   "marketplaces_checked": 3,
-  "listings_inspected": 75,
-  "qualifying_matches": 4,
-  "best_overall": {
-    "id": "https://buyee.jp/paypayfleamarket/item/z751710492?conversionType=jdirectitems_auction_DirectSearch",
-    "title": "Brand new, size M, Mizuno GX-Sonic Royal PW",
-    "model": "GX Sonic (Unspecified Generation)",
-    "price_jpy": 34700,
-    "price_gbp": 180.44,
-    "condition": "Brand New / Unused",
-    "marketplace": "Buyee Yahoo Auctions",
-    "url": "https://buyee.jp/paypayfleamarket/item/z751710492?conversionType=jdirectitems_auction_DirectSearch",
-    "score": 95,
-    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-    "badge": "BEST OVERALL"
-  },
-  "cheapest_verified": {
-    "id": "https://buyee.jp/mercari/item/m64794977043?conversionType=Mercari_DirectSearch",
-    "title": "10% OFFMizuno GX.SONIC.ROYAL SF, Size M34,000 YEN(US$220.66)",
-    "model": "GX Sonic (Unspecified Generation)",
-    "price_jpy": 34000,
-    "price_gbp": 176.8,
-    "condition": "New / Unused (Inferred)",
-    "marketplace": "Buyee Mercari",
-    "url": "https://buyee.jp/mercari/item/m64794977043?conversionType=Mercari_DirectSearch",
-    "score": 85,
-    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-    "badge": "CHEAPEST VERIFIED"
-  },
-  "manual_review": [
-    {
-      "id": "https://buyee.jp/mercari/item/m67237133855?conversionType=Mercari_DirectSearch",
-      "title": "10% OFFItoman Mizuno Women's Swimsuit GX SONIC ROYAL SF Size M30,000 YEN(US$194.70)",
-      "model": "Unknown",
-      "price_jpy": 30000,
-      "price_gbp": 156.0,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m67237133855?conversionType=Mercari_DirectSearch",
-      "score": 0,
-      "reason": "Excluded term found: 'women'"
-    },
-    {
-      "id": "https://buyee.jp/paypayfleamarket/item/z751768030?conversionType=jdirectitems_auction_DirectSearch",
-      "title": "MIZUNO GX・SONIC STREAM M size ● Mizuno Sonic Stream V-Pants, Racing Swimsuit",
-      "model": "Unknown",
-      "price_jpy": 4300,
-      "price_gbp": 22.36,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Yahoo Auctions",
-      "url": "https://buyee.jp/paypayfleamarket/item/z751768030?conversionType=jdirectitems_auction_DirectSearch",
-      "score": 0,
-      "reason": "Excluded term found: 'stream'"
-    }
-  ],
-  "all_matches": [
-    {
-      "id": "https://buyee.jp/paypayfleamarket/item/z751710492?conversionType=jdirectitems_auction_DirectSearch",
-      "title": "Brand new, size M, Mizuno GX-Sonic Royal PW",
-      "model": "GX Sonic (Unspecified Generation)",
-      "price_jpy": 34700,
-      "price_gbp": 180.44,
-      "condition": "Brand New / Unused",
-      "marketplace": "Buyee Yahoo Auctions",
-      "url": "https://buyee.jp/paypayfleamarket/item/z751710492?conversionType=jdirectitems_auction_DirectSearch",
-      "score": 95,
-      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-      "badge": "BEST OVERALL"
-    },
-    {
-      "id": "https://buyee.jp/mercari/item/m85444104046?conversionType=Mercari_DirectSearch",
-      "title": "10% OFFBrand new, size M, Mizuno GX-Sonic Royal PW38,500 YEN(US$249.87)",
-      "model": "GX Sonic (Unspecified Generation)",
-      "price_jpy": 38500,
-      "price_gbp": 200.2,
-      "condition": "Brand New / Unused",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m85444104046?conversionType=Mercari_DirectSearch",
-      "score": 95,
-      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit."
-    },
-    {
-      "id": "https://buyee.jp/mercari/item/m64794977043?conversionType=Mercari_DirectSearch",
-      "title": "10% OFFMizuno GX.SONIC.ROYAL SF, Size M34,000 YEN(US$220.66)",
-      "model": "GX Sonic (Unspecified Generation)",
-      "price_jpy": 34000,
-      "price_gbp": 176.8,
-      "condition": "New / Unused (Inferred)",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m64794977043?conversionType=Mercari_DirectSearch",
-      "score": 85,
-      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-      "badge": "CHEAPEST VERIFIED"
-    },
-    {
-      "id": "https://buyee.jp/mercari/item/m15422340329?conversionType=Mercari_DirectSearch",
-      "title": "10% OFFMizuno GX.SONIC.ROYAL (MT) Size M Closed Back ⭐︎ Limited Edition40,000 YEN(US$259.60)",
-      "model": "GX Sonic (Unspecified Generation)",
-      "price_jpy": 40000,
-      "price_gbp": 208.0,
-      "condition": "New / Unused (Inferred)",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m15422340329?conversionType=Mercari_DirectSearch",
-      "score": 85,
-      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit."
-    }
-  ],
-  "errors": []
+  "listings_inspected": 0,
+  "qualifying_matches": 0,
+  "best_overall": null,
+  "cheapest_verified": null,
+  "manual_review": [],
+  "all_matches": [],
+  "errors": [
+    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
+  ]
 }

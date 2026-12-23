@@ -1,62 +1,15 @@
 {
-  "last_successful_scan": "2026-12-22T23:17:36.268565+00:00",
+  "last_successful_scan": "2026-12-23T00:00:54.076859+00:00",
   "marketplaces_checked": 3,
-  "listings_inspected": 75,
-  "qualifying_matches": 2,
-  "best_overall": {
-    "id": "https://buyee.jp/mercari/item/m29666330628?conversionType=Mercari_DirectSearch",
-    "title": "Brand new, size M, Mizuno GX-Sonic Royal PW37,305 YEN(US$241.74)",
-    "model": "GX Sonic (Unspecified Generation)",
-    "price_jpy": 37305,
-    "price_gbp": 193.99,
-    "condition": "Brand New / Unused",
-    "marketplace": "Buyee Mercari",
-    "url": "https://buyee.jp/mercari/item/m29666330628?conversionType=Mercari_DirectSearch",
-    "score": 95,
-    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-    "badge": "BEST OVERALL"
-  },
-  "cheapest_verified": {
-    "id": "https://buyee.jp/mercari/item/m64134684544?conversionType=Mercari_DirectSearch",
-    "title": "Central Mizuno GX・SONIC NEO M FINA Approved High-Speed ​​Swimsuit7,999 YEN(US$51.84)",
-    "model": "GX Sonic NEO",
-    "price_jpy": 7999,
-    "price_gbp": 41.59,
-    "condition": "New / Unused (Inferred)",
-    "marketplace": "Buyee Mercari",
-    "url": "https://buyee.jp/mercari/item/m64134684544?conversionType=Mercari_DirectSearch",
-    "score": 85,
-    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-    "badge": "CHEAPEST VERIFIED"
-  },
+  "listings_inspected": 0,
+  "qualifying_matches": 0,
+  "best_overall": null,
+  "cheapest_verified": null,
   "manual_review": [],
-  "all_matches": [
-    {
-      "id": "https://buyee.jp/mercari/item/m29666330628?conversionType=Mercari_DirectSearch",
-      "title": "Brand new, size M, Mizuno GX-Sonic Royal PW37,305 YEN(US$241.74)",
-      "model": "GX Sonic (Unspecified Generation)",
-      "price_jpy": 37305,
-      "price_gbp": 193.99,
-      "condition": "Brand New / Unused",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m29666330628?conversionType=Mercari_DirectSearch",
-      "score": 95,
-      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-      "badge": "BEST OVERALL"
-    },
-    {
-      "id": "https://buyee.jp/mercari/item/m64134684544?conversionType=Mercari_DirectSearch",
-      "title": "Central Mizuno GX・SONIC NEO M FINA Approved High-Speed ​​Swimsuit7,999 YEN(US$51.84)",
-      "model": "GX Sonic NEO",
-      "price_jpy": 7999,
-      "price_gbp": 41.59,
-      "condition": "New / Unused (Inferred)",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m64134684544?conversionType=Mercari_DirectSearch",
-      "score": 85,
-      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-      "badge": "CHEAPEST VERIFIED"
-    }
-  ],
-  "errors": []
+  "all_matches": [],
+  "errors": [
+    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
+  ]
 }

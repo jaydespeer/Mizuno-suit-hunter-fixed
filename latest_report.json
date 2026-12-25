@@ -1,74 +1,15 @@
 {
-  "last_successful_scan": "2026-12-25T19:03:45.639012+00:00",
+  "last_successful_scan": "2026-12-25T23:27:13.135764+00:00",
   "marketplaces_checked": 3,
-  "listings_inspected": 75,
-  "qualifying_matches": 1,
-  "best_overall": {
-    "id": "https://buyee.jp/mercari/item/m81587960757?conversionType=Mercari_DirectSearch",
-    "title": "[Discontinued] Mizuno GX-SONIC VI (6) CR M size competitive swimsuit18,800 YEN(US$121.83)",
-    "model": "GX Sonic VI",
-    "price_jpy": 18800,
-    "price_gbp": 97.76,
-    "condition": "New / Unused (Inferred)",
-    "marketplace": "Buyee Mercari",
-    "url": "https://buyee.jp/mercari/item/m81587960757?conversionType=Mercari_DirectSearch",
-    "score": 85,
-    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-    "badge": "BEST OVERALL"
-  },
-  "cheapest_verified": {
-    "id": "https://buyee.jp/mercari/item/m81587960757?conversionType=Mercari_DirectSearch",
-    "title": "[Discontinued] Mizuno GX-SONIC VI (6) CR M size competitive swimsuit18,800 YEN(US$121.83)",
-    "model": "GX Sonic VI",
-    "price_jpy": 18800,
-    "price_gbp": 97.76,
-    "condition": "New / Unused (Inferred)",
-    "marketplace": "Buyee Mercari",
-    "url": "https://buyee.jp/mercari/item/m81587960757?conversionType=Mercari_DirectSearch",
-    "score": 85,
-    "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-    "badge": "BEST OVERALL"
-  },
-  "manual_review": [
-    {
-      "id": "https://buyee.jp/mercari/item/m22991379071?conversionType=Mercari_DirectSearch",
-      "title": "Brand new, size S, Mizuno GX-Sonic Royal PW33,999 YEN(US$220.32)",
-      "model": "GX Sonic",
-      "price_jpy": 33999,
-      "price_gbp": 176.79,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m22991379071?conversionType=Mercari_DirectSearch",
-      "score": 0,
-      "reason": "Missing clear Size M evidence"
-    },
-    {
-      "id": "https://buyee.jp/mercari/item/m21682964726?conversionType=Mercari_DirectSearch",
-      "title": "[New] [Unused] MIZUNO GX・SONIC ROYAL PW M size37,000 YEN(US$239.76)",
-      "model": "Unknown",
-      "price_jpy": 37000,
-      "price_gbp": 192.4,
-      "condition": "Uncertain",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m21682964726?conversionType=Mercari_DirectSearch",
-      "score": 0,
-      "reason": "Excluded term found: 'used'"
-    }
-  ],
-  "all_matches": [
-    {
-      "id": "https://buyee.jp/mercari/item/m81587960757?conversionType=Mercari_DirectSearch",
-      "title": "[Discontinued] Mizuno GX-SONIC VI (6) CR M size competitive swimsuit18,800 YEN(US$121.83)",
-      "model": "GX Sonic VI",
-      "price_jpy": 18800,
-      "price_gbp": 97.76,
-      "condition": "New / Unused (Inferred)",
-      "marketplace": "Buyee Mercari",
-      "url": "https://buyee.jp/mercari/item/m81587960757?conversionType=Mercari_DirectSearch",
-      "score": 85,
-      "reason": "Verified Men's Size M Mizuno GX Sonic racing suit.",
-      "badge": "BEST OVERALL"
-    }
-  ],
-  "errors": []
+  "listings_inspected": 0,
+  "qualifying_matches": 0,
+  "best_overall": null,
+  "cheapest_verified": null,
+  "manual_review": [],
+  "all_matches": [],
+  "errors": [
+    "Buyee Mercari: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Yahoo Auctions: Loaded page, but 0 item cards matched (Title: 403 Forbidden)",
+    "Buyee Rakuma: Loaded page, but 0 item cards matched (Title: 403 Forbidden)"
+  ]
 }
